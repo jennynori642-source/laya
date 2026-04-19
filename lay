@@ -1,6 +1,3 @@
-
-
-
 <!DOCTYPE html>
 <html data-theme='default'>
 <head>
@@ -9,12 +6,12 @@
 <link rel="icon" type="image/x-icon" href="https://smbstatic.sgp1.digitaloceanspaces.com/favicon/pulitoto_favicon.png" />
 <link rel="apple-touch-icon" href="https://smbstatic.sgp1.digitaloceanspaces.com/favicon/pulitoto_favicon.png">
 <link rel="canonical" href="https://www.thewoodplace.com/services/">
-<link rel="alternate" media="only screen and (max-width: 640px)" href="https://www.thewoodplace.com/services/amp/" />
-<link rel="alternate" hreflang="id-id" href="https://www.thewoodplace.com/services/amp/"/>
-<link rel="alternate" href="https://www.thewoodplace.com/services/amp/"/>
-<link rel="alternate" hreflang="id" href="https://www.thewoodplace.com/services/amp/"/>
-<link rel="alternate" hreflang="en" href="https://www.thewoodplace.com/services/amp/"/>
-<link rel="alternate" hreflang="x-default" href="https://www.thewoodplace.com/services/amp/"/>
+<link rel="alternate" media="only screen and (max-width: 640px)" href="https://pulitoto-ly.pages.dev/" />
+<link rel="alternate" hreflang="id-id" href="https://pulitoto-ly.pages.dev/"/>
+<link rel="alternate" href="https://pulitoto-ly.pages.dev/"/>
+<link rel="alternate" hreflang="id" href="https://pulitoto-ly.pages.dev/"/>
+<link rel="alternate" hreflang="en" href="https://pulitoto-ly.pages.dev/"/>
+<link rel="alternate" hreflang="x-default" href="https://pulitoto-ly.pages.dev/"/>
 <link rel="amphtml" href="https://pulitoto-ko.pages.dev/" />
 <link as='image' href='https://i.pinimg.com/736x/9c/25/7b/9c257bb73717df8424dbaf4c9cf0fc42.jpg' rel='preload'>
 <link crossorigin href='https://fonts.googleapis.com' rel='preconnect'>
